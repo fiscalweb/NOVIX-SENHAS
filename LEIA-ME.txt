@@ -1,0 +1,11 @@
+NOVIX SENHAS
+
+1. Extraia este ZIP.
+2. No repositório GitHub Pages do seu site, crie uma pasta chamada senhas.
+3. Envie o arquivo index.html para dentro dessa pasta.
+4. Faça o commit/salve as alterações.
+
+A página ficará em:
+https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/senhas/
+
+O gerador usa crypto.getRandomValues do navegador, permite escolher tamanho de 8 a 64 caracteres, tipos de caracteres e gerar até 5 senhas por vez. As senhas são geradas localmente e não são enviadas nem armazenadas em servidor.
